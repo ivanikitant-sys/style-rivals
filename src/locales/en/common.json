@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "wardrobe": "Wardrobe",
+    "scanner": "AI Scanner",
+    "outfitBuilder": "Outfit Builder",
+    "battles": "Battles",
+    "upgrade": "Upgrade",
+    "repair": "Repair",
+    "marketplace": "Marketplace",
+    "shop": "Shop",
+    "tasks": "Tasks",
+    "profile": "Profile",
+    "settings": "Settings",
+    "admin": "Admin"
+  },
+  "dashboard": {
+    "welcome": "Welcome back,",
+    "subtitle": "Overview of your collection, rating, and recent activity",
+    "level": "Level",
+    "rating": "Rating",
+    "itemsCount": "Wardrobe Items",
+    "winRate": "Win Rate",
+    "quickActions": "Quick Actions",
+    "recentItems": "Recent Wardrobe Additions"
+  },
+  "settings": {
+    "title": "Account Settings",
+    "language": "Interface Language",
+    "save": "Save Settings",
+    "saved": "Settings saved successfully"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "denied": "Access denied. Server role admin required.",
+    "addItem": "Add Item to Catalog",
+    "auditLogs": "Admin Audit Logs"
+  }
+}
