@@ -222,3 +222,35 @@ export default function WardrobePage() {
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <Link
+                href="/outfit-builder"
+                className="text-center py-2 bg-[#222222] text-white text-xs rounded hover:bg-[#111111]"
+              >
+                В конструктор
+              </Link>
+              <Link
+                href="/marketplace"
+                className="text-center py-2 border border-[#E5E5E5] text-xs rounded hover:bg-[#F5F5F5]"
+              >
+                Продать
+              </Link>
+              <Link
+                href="/repair"
+                className="text-center py-2 border border-[#E5E5E5] text-xs rounded hover:bg-[#F5F5F5]"
+              >
+                Починить
+              </Link>
+              <Link
+                href="/upgrade"
+                className="text-center py-2 border border-[#E5E5E5] text-xs rounded hover:bg-[#F5F5F5]"
+              >
+                Upgrade
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
