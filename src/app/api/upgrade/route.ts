@@ -2,7 +2,10 @@ import { NextResponse } from 'next/server';
 import { z } from 'zod';
 import { createClient } from '@/lib/supabase/server';
 
-const schema = z.object({ instanceId: z.string().uuid() });
+const schema = z.object({
+  sourceInstanceId: z.string().uuid(),
+  targetCatalogId: z.string().uuid(),
+});
 
 export async function POST(request: Request) {
   try {
@@ -12,10 +15,11 @@ export async function POST(request: Request) {
 
     const body = await request.json();
     const parsed = schema.safeParse(body);
-    if (!parsed.success) return NextResponse.json({ error: 'Неверный ID' }, { status: 400 });
+    if (!parsed.success) return NextResponse.json({ error: 'Выберите обе вещи' }, { status: 400 });
 
-    const { data, error } = await supabase.rpc('upgrade_item', {
-      p_instance_id: parsed.data.instanceId,
+    const { data, error } = await supabase.rpc('upgrade_to_target', {
+      p_source_instance_id: parsed.data.sourceInstanceId,
+      p_target_catalog_id: parsed.data.targetCatalogId,
       p_user_id: user.id,
     });
 
