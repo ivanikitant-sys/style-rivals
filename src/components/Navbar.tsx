@@ -35,7 +35,7 @@ export function Navbar({ coins, sp, isAdmin }: NavbarProps) {
   return (
     <header className="flex flex-wrap justify-between items-center border-b border-[#E5E5E5] pb-4 mb-6 gap-4">
       <div className="flex flex-wrap gap-4 items-center">
-        <Link href="/dashboard" className="font-bold text-lg tracking-tight">
+        <Link href="/" className="font-bold text-lg tracking-tight">
           STYLE RIVALS
         </Link>
         <nav className="flex flex-wrap gap-4 items-center">
