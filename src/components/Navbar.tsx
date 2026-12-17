@@ -24,7 +24,6 @@ export function Navbar({ coins, sp, isAdmin }: NavbarProps) {
     { href: '/repair', label: t.nav.repair },
     { href: '/marketplace', label: t.nav.marketplace },
     { href: '/shop', label: t.nav.shop },
-    { href: '/tasks', label: t.nav.tasks },
     { href: '/profile', label: t.nav.profile },
     { href: '/settings', label: t.nav.settings },
   ];
